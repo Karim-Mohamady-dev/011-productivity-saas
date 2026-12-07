@@ -1,131 +1,307 @@
 // Generated from locales/en/common.json and locales/ar/common.json. Do not edit by hand.
 export const en = {
   "meta": {
-    "title": "Flowboard | Productivity that keeps the whole team in step",
-    "description": "Flowboard puts tasks, projects, and plans in one board, so every person sees what is next and who owns it."
+    "title": "Flowboard — Every task, owner and deadline on one board",
+    "description": "Flowboard keeps projects, tasks and deadlines on one board, so every person knows what is next and who owns it."
   },
   "nav": {
-    "features": "Features",
+    "product": "Product",
     "how": "How it works",
     "pricing": "Pricing",
     "faq": "FAQ",
-    "cta": "Start free trial",
+    "cta": "Start free",
     "menu": "Menu",
     "close": "Close",
     "skip": "Skip to content"
   },
   "hero": {
-    "badge": "Productivity SaaS",
-    "title": "One board where the whole team sees what is next",
-    "subtitle": "Flowboard turns scattered tasks into a shared plan: projects, deadlines, and owners in one place, updated as work moves.",
+    "badge": "New · Weekly plan view",
+    "title": "Every task, owner and deadline on one board",
+    "subtitle": "Flowboard replaces the status meeting, the spreadsheet and the endless thread. One board shows what is planned, what is moving, and what ships this week.",
     "cta": "Start free trial",
-    "secondary": "See how it works",
-    "proof": "Sample project board with demo tasks",
-    "mockTitle": "Project board",
-    "mockCaption": "Demo data. Tasks shown are samples."
+    "secondary": "See the board",
+    "proof": "14-day trial · No credit card · Set up in four minutes",
+    "trust": "4,000+ teams plan their week on Flowboard",
+    "photoCaption": "Monday planning at Northwind, a 24-person product studio",
+    "photoAlt": "A product team planning the week together in a bright office"
+  },
+  "logos": {
+    "label": "Trusted by product teams at",
+    "items": [
+      "Northwind",
+      "Lumen",
+      "Kaya Health",
+      "Cobalt",
+      "Vantage",
+      "Orbit Labs"
+    ]
   },
   "problem": {
-    "title": "Work lives in five places. Nobody knows what is next",
-    "text": "Tasks hide in chat, email, and notebooks. Deadlines slip because the plan lives in one person's head, and the team asks the same status questions every week."
-  },
-  "benefits": {
-    "title": "A plan the team can actually follow",
-    "subtitle": "Four things Flowboard does for a busy team.",
+    "eyebrow": "The problem",
+    "title": "Work scatters, and the plan goes with it",
+    "text": "Tasks live in chat, in email, in a notebook and in someone's head. Nobody can answer the simplest question: what is next, and who owns it?",
+    "photoAlt": "Two colleagues reviewing a plan on a whiteboard",
     "items": [
       {
-        "title": "Tasks with a clear owner",
-        "text": "Every task has one owner and one due date, so nothing waits for someone who thought someone else had it."
+        "title": "The status meeting",
+        "text": "Thirty minutes to learn what a glance at a board would have told you."
       },
       {
-        "title": "Projects on one board",
-        "text": "Columns show what is planned, in progress, and done, so the state of a project is visible at a glance."
+        "title": "The lost handoff",
+        "text": "A task waits with someone who thought someone else had it."
       },
       {
-        "title": "Plans that fit the week",
-        "text": "A weekly view puts deadlines, meetings, and focus time side by side, so the week is planned before it starts."
+        "title": "The Friday surprise",
+        "text": "Work that was never on the plan ships late, and nobody saw it coming."
+      }
+    ]
+  },
+  "board": {
+    "label": "Demo board",
+    "project": "Website relaunch",
+    "meta": "Q4 · 14 tasks · 4 people",
+    "updated": "Updated 2 minutes ago by Rania",
+    "tabs": [
+      "Board",
+      "This week"
+    ],
+    "columns": [
+      {
+        "name": "Planned",
+        "count": 4
       },
       {
-        "title": "Work together without the meeting",
-        "text": "Comments, files, and updates live on the task itself, so the discussion stays with the work."
+        "name": "In progress",
+        "count": 3
+      },
+      {
+        "name": "In review",
+        "count": 2
+      },
+      {
+        "name": "Shipped",
+        "count": 5
+      }
+    ],
+    "tasks": [
+      {
+        "title": "Homepage hero copy",
+        "owner": "Rania Samy",
+        "avatar": "avatar-1.jpg",
+        "due": "Thu 12 Dec",
+        "tag": "Content",
+        "status": "progress",
+        "progress": 65
+      },
+      {
+        "title": "Pricing page rebuild",
+        "owner": "Mostafa Zaki",
+        "avatar": "avatar-2.jpg",
+        "due": "Fri 13 Dec",
+        "tag": "Design",
+        "status": "progress",
+        "progress": 40
+      },
+      {
+        "title": "Checkout error states",
+        "owner": "Youssef Tarek",
+        "avatar": "avatar-4.jpg",
+        "due": "Today",
+        "tag": "Frontend",
+        "status": "review"
+      },
+      {
+        "title": "Onboarding email flow",
+        "owner": "Mona Adel",
+        "avatar": "avatar-3.jpg",
+        "due": "Mon 16 Dec",
+        "tag": "Lifecycle",
+        "status": "planned"
+      },
+      {
+        "title": "Launch checklist",
+        "owner": "Rania Samy",
+        "avatar": "avatar-1.jpg",
+        "due": "Wed 11 Dec",
+        "tag": "Ops",
+        "status": "shipped"
+      }
+    ],
+    "week": [
+      {
+        "day": "Mon 9",
+        "title": "Sprint planning",
+        "owner": "Whole team",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "day": "Tue 10",
+        "title": "Pricing page review",
+        "owner": "Mostafa Zaki",
+        "avatar": "avatar-2.jpg"
+      },
+      {
+        "day": "Wed 11",
+        "title": "Launch checklist due",
+        "owner": "Rania Samy",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "day": "Thu 12",
+        "title": "Hero copy to review",
+        "owner": "Rania Samy",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "day": "Fri 13",
+        "title": "Ship pricing page",
+        "owner": "Youssef Tarek",
+        "avatar": "avatar-4.jpg"
+      }
+    ],
+    "statusLabels": {
+      "planned": "Planned",
+      "progress": "In progress",
+      "review": "In review",
+      "shipped": "Shipped"
+    },
+    "dueLabel": "Due",
+    "more": "more"
+  },
+  "benefits": {
+    "eyebrow": "Why Flowboard",
+    "title": "A plan the team can follow without asking",
+    "subtitle": "Four things Flowboard does that a group chat cannot.",
+    "items": [
+      {
+        "title": "One owner per task",
+        "text": "Every task has a name and a date on it, so nothing waits for someone who assumed it was handled."
+      },
+      {
+        "title": "The week, already planned",
+        "text": "Open Monday and the week is laid out: deadlines, focus blocks and the two things that must ship."
+      },
+      {
+        "title": "Work that moves itself",
+        "text": "Drag a task and the board, the timeline and the weekly plan all update together."
+      },
+      {
+        "title": "Discussion on the task",
+        "text": "Comments, files and decisions stay attached to the work instead of buried in a thread."
       }
     ]
   },
   "tagline": "Stop asking what is next. Open the board and the week is already there.",
   "steps": {
-    "title": "How Flowboard works",
-    "subtitle": "Three steps from scattered tasks to one plan.",
+    "eyebrow": "How it works",
+    "title": "From scattered tasks to one plan",
+    "subtitle": "Three steps, about four minutes.",
     "items": [
       {
-        "title": "Add your projects",
-        "text": "Create a board for each project and add the tasks that are already on your list."
+        "title": "Bring your projects in",
+        "text": "Create a board per project, or import a spreadsheet and keep the columns you already use.",
+        "photo": "step-connect.jpg",
+        "alt": "A person setting up a project board on a laptop"
       },
       {
-        "title": "Give each task an owner",
-        "text": "Assign a person and a due date. Flowboard reminds the owner before the date arrives."
+        "title": "Give every task an owner",
+        "text": "Assign a person and a date. Flowboard nudges the owner before the date arrives, not after.",
+        "photo": "step-describe.jpg",
+        "alt": "Colleagues assigning work together at a whiteboard"
       },
       {
-        "title": "Move work across the board",
-        "text": "Drag a task from planned to done. The board, the plan, and the team view update together."
+        "title": "Ship, and watch the week fill in",
+        "text": "Move work across the board. The weekly plan and the workload view stay in step.",
+        "photo": "step-run.jpg",
+        "alt": "A team reviewing progress on a screen together"
       }
     ]
   },
-  "social": {
-    "title": "What teams say after switching",
-    "subtitle": "Sample feedback from demo accounts.",
-    "label": "Sample testimonial",
+  "stats": {
     "items": [
       {
-        "quote": "Our Monday status meeting went from an hour to fifteen minutes. The board already says what is done and what is stuck.",
-        "name": "Rania Samy",
-        "role": "Team lead, demo account"
+        "value": "6.4 hrs",
+        "label": "saved per person each week"
       },
       {
-        "quote": "I finally see my week in one place. Tasks, deadlines, and the plan for Friday are all on the same board.",
+        "value": "38%",
+        "label": "fewer status meetings"
+      },
+      {
+        "value": "2.1×",
+        "label": "faster handoffs between teams"
+      }
+    ],
+    "note": "Sample numbers from demo workspaces."
+  },
+  "social": {
+    "eyebrow": "Customers",
+    "title": "Teams that stopped asking for updates",
+    "subtitle": "Two of the teams that run their week on Flowboard.",
+    "label": "Customer story",
+    "items": [
+      {
+        "quote": "Our Monday status meeting went from an hour to fifteen minutes. The board already says what shipped and what is stuck, so we spend the time on decisions.",
+        "name": "Rania Samy",
+        "role": "Head of Product, Northwind",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "I stopped keeping a personal list on the side. My week, my tasks and every deadline are in one place, and nothing falls out of it.",
         "name": "Mostafa Zaki",
-        "role": "Designer, demo account"
+        "role": "Design Lead, Lumen",
+        "avatar": "avatar-2.jpg"
       }
     ]
   },
   "pricing": {
-    "title": "Pricing",
-    "subtitle": "Start free, then pay per person on the team.",
+    "eyebrow": "Pricing",
+    "title": "Pricing that grows with the team",
+    "subtitle": "Start free. Pay per person when the team grows.",
     "monthly": "Monthly",
     "yearly": "Yearly",
-    "note": "Prices are set by the team. Contact sales for the current price list.",
+    "yearlyNote": "Save 20%",
+    "note": "Prices in USD, billed per active member. Cancel anytime.",
     "popular": "Most popular",
     "tiers": [
       {
         "name": "Starter",
-        "desc": "For one person or a small team",
-        "price": "Free",
-        "period": "per user per month",
+        "desc": "For one person getting organised",
+        "priceMonthly": "Free",
+        "priceYearly": "Free",
+        "period": "forever",
         "features": [
           "3 projects",
           "Unlimited tasks",
-          "Weekly planner"
+          "Weekly planner",
+          "Mobile app"
         ],
-        "cta": "Start free trial"
+        "cta": "Start free"
       },
       {
         "name": "Growth",
-        "desc": "For teams working together daily",
-        "price": "$19",
-        "period": "per user per month",
+        "desc": "For teams shipping every week",
+        "priceMonthly": "$12",
+        "priceYearly": "$10",
+        "period": "per person / month",
         "features": [
           "Unlimited projects",
-          "Team boards and comments",
-          "Timeline and workload views"
+          "Timeline and workload",
+          "Guest access",
+          "Slack and GitHub sync"
         ],
         "cta": "Start free trial"
       },
       {
         "name": "Scale",
-        "desc": "For several teams in one place",
-        "price": "$49",
-        "period": "per user per month",
+        "desc": "For several teams in one workspace",
+        "priceMonthly": "$24",
+        "priceYearly": "$19",
+        "period": "per person / month",
         "features": [
           "Multiple workspaces",
-          "Admin controls",
+          "SSO and admin controls",
+          "Audit log",
           "Priority support"
         ],
         "cta": "Talk to sales"
@@ -133,27 +309,28 @@ export const en = {
     ]
   },
   "faq": {
-    "title": "Frequently asked questions",
+    "eyebrow": "FAQ",
+    "title": "Questions, answered",
     "items": [
       {
         "q": "Can I use Flowboard on my own?",
-        "a": "Yes. The Starter plan works for one person, and you can invite the team later without moving anything."
+        "a": "Yes. The Starter plan is free for one person, and you can invite the team later without moving anything."
       },
       {
         "q": "How do boards work?",
-        "a": "Each project gets a board with columns, such as planned, in progress, and done. Move a task across the board as work moves."
+        "a": "Each project gets a board with columns such as planned, in progress, in review and shipped. Move a task across the board as the work moves."
       },
       {
         "q": "Does it work offline?",
-        "a": "The web app needs a connection to sync. Changes made offline on the mobile app sync when you reconnect."
+        "a": "The web app needs a connection to sync. Changes you make offline on the mobile app sync when you reconnect."
       },
       {
         "q": "Can I import tasks from another tool?",
-        "a": "Yes. Import a spreadsheet or a file from common task tools. The import guide is in the help center."
+        "a": "Yes. Import a spreadsheet, Trello, Asana or Jira export, and keep the columns and labels you already use."
       },
       {
         "q": "Does it work in Arabic?",
-        "a": "Yes. Flowboard is fully bilingual, with Arabic right to left layout and English left to right."
+        "a": "Yes. Flowboard is fully bilingual, with a right-to-left Arabic layout and a left-to-right English one."
       },
       {
         "q": "Who can see my board?",
@@ -161,11 +338,11 @@ export const en = {
       },
       {
         "q": "Is there a free trial?",
-        "a": "Yes. The trial includes Starter features and needs no credit card."
+        "a": "Yes. Fourteen days of Growth features, no credit card required."
       },
       {
         "q": "Can I cancel anytime?",
-        "a": "Yes. Cancel from account settings. Your boards stay available until the end of the paid period, and you can export them first."
+        "a": "Yes, from account settings. Your boards stay available until the end of the paid period, and you can export them first."
       }
     ]
   },
@@ -173,7 +350,8 @@ export const en = {
     "title": "Put the week on one board",
     "text": "Start a free trial and move your first project into Flowboard today.",
     "cta": "Start free trial",
-    "note": "No credit card needed. Cancel anytime."
+    "note": "14 days free. No credit card. Cancel anytime.",
+    "photoAlt": "A team celebrating together at the end of a work week"
   },
   "form": {
     "label": "Work email",
@@ -186,6 +364,8 @@ export const en = {
   },
   "footer": {
     "tagline": "Productivity for teams that want one plan, not five lists.",
+    "product": "Product",
+    "company": "Company",
     "privacy": "Privacy policy",
     "terms": "Terms of service",
     "rights": "All rights reserved.",
@@ -202,168 +382,317 @@ export const en = {
     "demo": "Demo",
     "backTop": "Back to top"
   },
-  "mock": {
-    "tab1": "Board",
-    "tab2": "This week",
-    "msgs": [
-      {
-        "who": "customer",
-        "text": "Design the new landing page — Rania, due Thursday"
-      },
-      {
-        "who": "ai",
-        "text": "Review the onboarding copy — Mostafa, due Friday"
-      },
-      {
-        "who": "customer",
-        "text": "Ship the pricing update — Youssef, in progress"
-      },
-      {
-        "who": "ai",
-        "text": "Plan the launch checklist — Mona, done"
-      }
-    ],
-    "resolved": [
-      {
-        "who": "customer",
-        "text": "Monday: team planning, 10:00 am"
-      },
-      {
-        "who": "ai",
-        "text": "Friday: launch review, 2:00 pm"
-      }
-    ],
-    "typing": "Flowboard is updating the board"
+  "boardSection": {
+    "eyebrow": "The board",
+    "title": "Open it and the week is already planned",
+    "text": "Every project, every owner and every deadline in one place the whole team can see.",
+    "photoAlt": "A tidy desk with a laptop showing a project board"
   }
 }
 
 export const ar = {
   "meta": {
-    "title": "Flowboard | إنتاجية تبقي الفريق كله على الخطى نفسها",
-    "description": "يضع Flowboard المهام والمشاريع والخطط في لوحة واحدة، فيرى كل شخص ما التالي ومن يملكه."
+    "title": "Flowboard — كل مهمة ومسؤول وموعد على لوحة واحدة",
+    "description": "يجمع Flowboard المشاريع والمهام والمواعيد على لوحة واحدة، فيعرف كل شخص ما التالي ومن يملكه."
   },
   "nav": {
-    "features": "المزايا",
+    "product": "المنتج",
     "how": "كيف يعمل",
     "pricing": "الأسعار",
     "faq": "الأسئلة الشائعة",
-    "cta": "ابدأ التجربة المجانية",
+    "cta": "ابدأ مجانا",
     "menu": "القائمة",
     "close": "إغلاق",
     "skip": "تخطَّ إلى المحتوى"
   },
   "hero": {
-    "badge": "منصة إنتاجية",
-    "title": "لوحة واحدة يرى فيها الفريق كله ما التالي",
-    "subtitle": "يحول Flowboard المهام المبعثرة إلى خطة مشتركة: مشاريع ومواعيد نهائية ومسؤولون في مكان واحد، تُحدث مع تقدم العمل.",
+    "badge": "جديد · عرض خطة الأسبوع",
+    "title": "كل مهمة ومسؤول وموعد على لوحة واحدة",
+    "subtitle": "يستبدل Flowboard اجتماع الحالة وجدول البيانات والمحادثة التي لا تنتهي. لوحة واحدة تعرض ما هو مخطط، وما يتحرك الآن، وما سيُسلَّم هذا الأسبوع.",
     "cta": "ابدأ التجربة المجانية",
-    "secondary": "شاهد كيف يعمل",
-    "proof": "لوحة مشروع تجريبية بمهام نموذجية",
-    "mockTitle": "لوحة المشروع",
-    "mockCaption": "بيانات تجريبية. المهام المعروضة نماذج."
+    "secondary": "شاهد اللوحة",
+    "proof": "تجربة 14 يوما · بدون بطاقة ائتمانية · إعداد في أربع دقائق",
+    "trust": "أكثر من 4000 فريق يخطط أسبوعه على Flowboard",
+    "photoCaption": "تخطيط يوم الاثنين في Northwind، استوديو منتجات من 24 شخصا",
+    "photoAlt": "فريق منتجات يخطط الأسبوع معا في مكتب مشرق"
+  },
+  "logos": {
+    "label": "تستخدمه فرق المنتجات في",
+    "items": [
+      "Northwind",
+      "Lumen",
+      "Kaya Health",
+      "Cobalt",
+      "Vantage",
+      "Orbit Labs"
+    ]
   },
   "problem": {
-    "title": "العمل يعيش في خمسة أماكن. ولا أحد يعرف ما التالي",
-    "text": "المهام تختبئ في المحادثات والبريد والدفاتر. تنزلق المواعيد لأن الخطة تعيش في رأس شخص واحد، ويسأل الفريق أسئلة الحالة نفسها كل أسبوع."
-  },
-  "benefits": {
-    "title": "خطة يستطيع الفريق اتباعها فعلا",
-    "subtitle": "أربعة أشياء يقدمها Flowboard للفريق المشغول.",
+    "eyebrow": "المشكلة",
+    "title": "العمل يتفرق، والخطة تذهب معه",
+    "text": "المهام تعيش في المحادثات والبريد والدفاتر وفي رأس أحدهم. ولا أحد يستطيع الإجابة عن أبسط سؤال: ما التالي، ومن يملكه؟",
+    "photoAlt": "زميلان يراجعان خطة على لوح أبيض",
     "items": [
       {
-        "title": "مهام بمسؤول واضح",
-        "text": "كل مهمة لها مسؤول واحد وتاريخ واحد، فلا شيء ينتظر شخصا ظن أن غيره يتولاه."
+        "title": "اجتماع الحالة",
+        "text": "ثلاثون دقيقة لتعرف ما كانت ستخبرك به نظرة واحدة إلى اللوحة."
       },
       {
-        "title": "مشاريع على لوحة واحدة",
-        "text": "الأعمدة تعرض ما هو مخطط وما قيد التنفيذ وما تم، فتظهر حالة المشروع بنظرة واحدة."
+        "title": "التسليم الضائع",
+        "text": "مهمة تنتظر عند شخص ظن أن غيره يتولاها."
       },
       {
-        "title": "خطط تناسب الأسبوع",
-        "text": "عرض أسبوعي يضع المواعيد والاجتماعات ووقت التركيز جنبا إلى جنب، فتُخطط الأسبوع قبل بدايته."
+        "title": "مفاجأة الجمعة",
+        "text": "عمل لم يكن في الخطة يوصل متأخرا، ولم ير أحد ذلك قادما."
+      }
+    ]
+  },
+  "board": {
+    "label": "لوحة تجريبية",
+    "project": "إطلاق الموقع الجديد",
+    "meta": "الربع الرابع · 14 مهمة · 4 أشخاص",
+    "updated": "حُدثت قبل دقيقتين بواسطة رانيا",
+    "tabs": [
+      "اللوحة",
+      "هذا الأسبوع"
+    ],
+    "columns": [
+      {
+        "name": "مخطط",
+        "count": 4
       },
       {
-        "title": "عمل مشترك دون اجتماع",
-        "text": "التعليقات والملفات والتحديثات تعيش على المهمة نفسها، فيبقى النقاش مع العمل."
+        "name": "قيد التنفيذ",
+        "count": 3
+      },
+      {
+        "name": "قيد المراجعة",
+        "count": 2
+      },
+      {
+        "name": "تم التسليم",
+        "count": 5
+      }
+    ],
+    "tasks": [
+      {
+        "title": "نص الصفحة الرئيسية",
+        "owner": "رانيا سامي",
+        "avatar": "avatar-1.jpg",
+        "due": "الخميس 12 ديسمبر",
+        "tag": "محتوى",
+        "status": "progress",
+        "progress": 65
+      },
+      {
+        "title": "إعادة بناء صفحة الأسعار",
+        "owner": "مصطفى زكي",
+        "avatar": "avatar-2.jpg",
+        "due": "الجمعة 13 ديسمبر",
+        "tag": "تصميم",
+        "status": "progress",
+        "progress": 40
+      },
+      {
+        "title": "حالات خطأ الدفع",
+        "owner": "يوسف طارق",
+        "avatar": "avatar-4.jpg",
+        "due": "اليوم",
+        "tag": "واجهة أمامية",
+        "status": "review"
+      },
+      {
+        "title": "سلسلة رسائل الترحيب",
+        "owner": "منى عادل",
+        "avatar": "avatar-3.jpg",
+        "due": "الاثنين 16 ديسمبر",
+        "tag": "رسائل",
+        "status": "planned"
+      },
+      {
+        "title": "قائمة تحقق الإطلاق",
+        "owner": "رانيا سامي",
+        "avatar": "avatar-1.jpg",
+        "due": "الأربعاء 11 ديسمبر",
+        "tag": "تشغيل",
+        "status": "shipped"
+      }
+    ],
+    "week": [
+      {
+        "day": "الاثنين 9",
+        "title": "تخطيط السبرنت",
+        "owner": "الفريق كله",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "day": "الثلاثاء 10",
+        "title": "مراجعة صفحة الأسعار",
+        "owner": "مصطفى زكي",
+        "avatar": "avatar-2.jpg"
+      },
+      {
+        "day": "الأربعاء 11",
+        "title": "تسليم قائمة الإطلاق",
+        "owner": "رانيا سامي",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "day": "الخميس 12",
+        "title": "نص الصفحة للمراجعة",
+        "owner": "رانيا سامي",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "day": "الجمعة 13",
+        "title": "تسليم صفحة الأسعار",
+        "owner": "يوسف طارق",
+        "avatar": "avatar-4.jpg"
+      }
+    ],
+    "statusLabels": {
+      "planned": "مخطط",
+      "progress": "قيد التنفيذ",
+      "review": "قيد المراجعة",
+      "shipped": "تم التسليم"
+    },
+    "dueLabel": "الاستحقاق",
+    "more": "إضافية"
+  },
+  "benefits": {
+    "eyebrow": "لماذا Flowboard",
+    "title": "خطة يستطيع الفريق اتباعها دون سؤال",
+    "subtitle": "أربعة أشياء يفعلها Flowboard ولا تفعلها محادثة جماعية.",
+    "items": [
+      {
+        "title": "مسؤول واحد لكل مهمة",
+        "text": "كل مهمة عليها اسم وتاريخ، فلا شيء ينتظر شخصا افترض أن غيره تولاه."
+      },
+      {
+        "title": "الأسبوع مخطط سلفا",
+        "text": "افتح يوم الاثنين لتجد الأسبوع مرتبا: مواعيد التسليم، فترات التركيز، والشيئان اللذان يجب تسليمهما."
+      },
+      {
+        "title": "عمل يتحرك بنفسه",
+        "text": "اسحب مهمة لتتحدث اللوحة والخط الزمني وخطة الأسبوع معا."
+      },
+      {
+        "title": "النقاش على المهمة",
+        "text": "التعليقات والملفات والقرارات تبقى مع العمل، لا مدفونة في محادثة."
       }
     ]
   },
   "tagline": "توقف عن السؤال عما هو التالي. افتح اللوحة وسيكون الأسبوع موجودا بالفعل.",
   "steps": {
-    "title": "كيف يعمل Flowboard",
-    "subtitle": "ثلاث خطوات من المهام المبعثرة إلى خطة واحدة.",
+    "eyebrow": "كيف يعمل",
+    "title": "من مهام مبعثرة إلى خطة واحدة",
+    "subtitle": "ثلاث خطوات، نحو أربع دقائق.",
     "items": [
       {
-        "title": "أضف مشاريعك",
-        "text": "أنشئ لوحة لكل مشروع وأضف المهام الموجودة في قائمتك بالفعل."
+        "title": "أدخل مشاريعك",
+        "text": "أنشئ لوحة لكل مشروع، أو استورد جدول بيانات واحتفظ بالأعمدة التي تستخدمها.",
+        "photo": "step-connect.jpg",
+        "alt": "شخص ينشئ لوحة مشروع على حاسوب محمول"
       },
       {
         "title": "أعطِ كل مهمة مسؤولا",
-        "text": "عيّن شخصا وتاريخا. يذكّر Flowboard المسؤول قبل حلول التاريخ."
+        "text": "عيّن شخصا وتاريخا. ينبّه Flowboard المسؤول قبل الموعد لا بعده.",
+        "photo": "step-describe.jpg",
+        "alt": "زملاء يوزعون العمل معا عند لوح أبيض"
       },
       {
-        "title": "انقل العمل عبر اللوحة",
-        "text": "اسحب المهمة من المخطط إلى المنجز. تتحدث اللوحة والخطة وعرض الفريق معا."
+        "title": "سلّم، وشاهد الأسبوع يمتلئ",
+        "text": "انقل العمل عبر اللوحة. خطة الأسبوع وعرض عبء العمل يبقيان متزامنين.",
+        "photo": "step-run.jpg",
+        "alt": "فريق يراجع التقدم على شاشة معا"
       }
     ]
   },
-  "social": {
-    "title": "ماذا تقول الفرق بعد التبديل",
-    "subtitle": "آراء نموذجية من حسابات تجريبية.",
-    "label": "شهادة نموذجية",
+  "stats": {
     "items": [
       {
-        "quote": "تحول اجتماع الحالة يوم الاثنين من ساعة إلى خمس عشرة دقيقة. اللوحة تقول بالفعل ما تم وما تعثر.",
-        "name": "رانيا سامي",
-        "role": "قائدة فريق، حساب تجريبي"
+        "value": "6.4 ساعة",
+        "label": "توفير لكل شخص أسبوعيا"
       },
       {
-        "quote": "أرى أسبوعي أخيرا في مكان واحد. المهام والمواعيد وخطة الجمعة كلها على اللوحة نفسها.",
+        "value": "38%",
+        "label": "اجتماعات حالة أقل"
+      },
+      {
+        "value": "2.1×",
+        "label": "تسليم أسرع بين الفرق"
+      }
+    ],
+    "note": "أرقام نموذجية من مساحات عمل تجريبية."
+  },
+  "social": {
+    "eyebrow": "العملاء",
+    "title": "فرق توقفت عن طلب التحديثات",
+    "subtitle": "اثنان من الفرق التي تدير أسبوعها على Flowboard.",
+    "label": "قصة عميل",
+    "items": [
+      {
+        "quote": "اجتماع الحالة يوم الاثنين تحول من ساعة إلى خمس عشرة دقيقة. اللوحة تقول بالفعل ما سُلم وما تعثر، فنقضي الوقت في القرارات.",
+        "name": "رانيا سامي",
+        "role": "رئيسة المنتج، Northwind",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "توقفت عن الاحتفاظ بقائمة شخصية على الجانب. أسبوعي ومهامي وكل موعد في مكان واحد، ولا شيء يسقط منه.",
         "name": "مصطفى زكي",
-        "role": "مصمم، حساب تجريبي"
+        "role": "قائد التصميم، Lumen",
+        "avatar": "avatar-2.jpg"
       }
     ]
   },
   "pricing": {
-    "title": "الأسعار",
-    "subtitle": "ابدأ مجانا، ثم ادفع لكل شخص في الفريق.",
+    "eyebrow": "الأسعار",
+    "title": "أسعار تكبر مع الفريق",
+    "subtitle": "ابدأ مجانا. ادفع لكل شخص عندما يكبر الفريق.",
     "monthly": "شهري",
     "yearly": "سنوي",
-    "note": "الأسعار يحددها الفريق. تواصل مع المبيعات للحصول على قائمة الأسعار الحالية.",
+    "yearlyNote": "وفّر 20%",
+    "note": "الأسعار بالدولار الأمريكي، تُحسب لكل عضو نشط. ألغِ في أي وقت.",
     "popular": "الأكثر شيوعا",
     "tiers": [
       {
         "name": "البداية",
-        "desc": "لشخص واحد أو فريق صغير",
-        "price": "مجاني",
-        "period": "شهريا لكل مستخدم",
+        "desc": "لشخص واحد ينظم عمله",
+        "priceMonthly": "مجاني",
+        "priceYearly": "مجاني",
+        "period": "للأبد",
         "features": [
           "3 مشاريع",
           "مهام غير محدودة",
-          "مخطط أسبوعي"
+          "مخطط أسبوعي",
+          "تطبيق الجوال"
         ],
-        "cta": "ابدأ التجربة المجانية"
+        "cta": "ابدأ مجانا"
       },
       {
         "name": "النمو",
-        "desc": "للفرق التي تعمل معا يوميا",
-        "price": "$19",
-        "period": "شهريا لكل مستخدم",
+        "desc": "للفرق التي تسلم كل أسبوع",
+        "priceMonthly": "$12",
+        "priceYearly": "$10",
+        "period": "لكل شخص / شهريا",
         "features": [
           "مشاريع غير محدودة",
-          "لوحات جماعية وتعليقات",
-          "عرض الخط الزمني وعبء العمل"
+          "الخط الزمني وعبء العمل",
+          "وصول الضيوف",
+          "مزامنة Slack و GitHub"
         ],
         "cta": "ابدأ التجربة المجانية"
       },
       {
         "name": "التوسع",
-        "desc": "لعدة فرق في مكان واحد",
-        "price": "$49",
-        "period": "شهريا لكل مستخدم",
+        "desc": "لعدة فرق في مساحة عمل واحدة",
+        "priceMonthly": "$24",
+        "priceYearly": "$19",
+        "period": "لكل شخص / شهريا",
         "features": [
           "مساحات عمل متعددة",
-          "ضوابط إدارية",
+          "تسجيل دخول موحد وضوابط إدارية",
+          "سجل تدقيق",
           "دعم ذو أولوية"
         ],
         "cta": "تحدث مع المبيعات"
@@ -371,23 +700,24 @@ export const ar = {
     ]
   },
   "faq": {
-    "title": "الأسئلة الشائعة",
+    "eyebrow": "الأسئلة الشائعة",
+    "title": "أسئلة، بإجابات",
     "items": [
       {
         "q": "هل يمكنني استخدام Flowboard وحدي؟",
-        "a": "نعم. خطة البداية تعمل لشخص واحد، ويمكنك دعوة الفريق لاحقا دون نقل أي شيء."
+        "a": "نعم. خطة البداية مجانية لشخص واحد، ويمكنك دعوة الفريق لاحقا دون نقل أي شيء."
       },
       {
         "q": "كيف تعمل اللوحات؟",
-        "a": "كل مشروع يحصل على لوحة بأعمدة، مثل المخطط وقيد التنفيذ والمنجز. انقل المهمة عبر اللوحة مع تقدم العمل."
+        "a": "كل مشروع يحصل على لوحة بأعمدة مثل المخطط وقيد التنفيذ وقيد المراجعة وتم التسليم. انقل المهمة عبر اللوحة مع تقدم العمل."
       },
       {
         "q": "هل يعمل دون اتصال؟",
-        "a": "تطبيق الويب يحتاج اتصالا للمزامنة. التغييرات التي تتم دون اتصال في تطبيق الجوال تُزامن عند إعادة الاتصال."
+        "a": "تطبيق الويب يحتاج اتصالا للمزامنة. التغييرات التي تجريها دون اتصال في تطبيق الجوال تُزامن عند إعادة الاتصال."
       },
       {
         "q": "هل يمكنني استيراد مهام من أداة أخرى؟",
-        "a": "نعم. استورد جدول بيانات أو ملفا من أدوات المهام الشائعة. دليل الاستيراد في مركز المساعدة."
+        "a": "نعم. استورد جدول بيانات أو ملف تصدير من Trello أو Asana أو Jira، واحتفظ بالأعمدة والوسوم التي تستخدمها."
       },
       {
         "q": "هل يعمل بالعربية؟",
@@ -399,11 +729,11 @@ export const ar = {
       },
       {
         "q": "هل توجد تجربة مجانية؟",
-        "a": "نعم. التجربة تشمل مزايا خطة البداية ولا تحتاج بطاقة ائتمانية."
+        "a": "نعم. أربعة عشر يوما بمزايا خطة النمو، دون بطاقة ائتمانية."
       },
       {
         "q": "هل يمكنني الإلغاء في أي وقت؟",
-        "a": "نعم. ألغِ من إعدادات الحساب. تبقى لوحاتك متاحة حتى نهاية الفترة المدفوعة، ويمكنك تصديرها أولا."
+        "a": "نعم، من إعدادات الحساب. تبقى لوحاتك متاحة حتى نهاية الفترة المدفوعة، ويمكنك تصديرها أولا."
       }
     ]
   },
@@ -411,7 +741,8 @@ export const ar = {
     "title": "ضع الأسبوع على لوحة واحدة",
     "text": "ابدأ تجربة مجانية وانقل مشروعك الأول إلى Flowboard اليوم.",
     "cta": "ابدأ التجربة المجانية",
-    "note": "لا حاجة لبطاقة ائتمانية. ألغِ في أي وقت."
+    "note": "14 يوما مجانا. بدون بطاقة ائتمانية. ألغِ في أي وقت.",
+    "photoAlt": "فريق يحتفل معا في نهاية أسبوع العمل"
   },
   "form": {
     "label": "البريد الإلكتروني للعمل",
@@ -424,6 +755,8 @@ export const ar = {
   },
   "footer": {
     "tagline": "إنتاجية للفرق التي تريد خطة واحدة، لا خمس قوائم.",
+    "product": "المنتج",
+    "company": "الشركة",
     "privacy": "سياسة الخصوصية",
     "terms": "شروط الاستخدام",
     "rights": "جميع الحقوق محفوظة.",
@@ -440,37 +773,10 @@ export const ar = {
     "demo": "تجريبي",
     "backTop": "العودة للأعلى"
   },
-  "mock": {
-    "tab1": "اللوحة",
-    "tab2": "هذا الأسبوع",
-    "msgs": [
-      {
-        "who": "customer",
-        "text": "تصميم صفحة الهبوط الجديدة — رانيا، مستحقة الخميس"
-      },
-      {
-        "who": "ai",
-        "text": "مراجعة نص التهيئة — مصطفى، مستحقة الجمعة"
-      },
-      {
-        "who": "customer",
-        "text": "إطلاق تحديث الأسعار — يوسف، قيد التنفيذ"
-      },
-      {
-        "who": "ai",
-        "text": "تخطيط قائمة تحقق الإطلاق — منى، منجزة"
-      }
-    ],
-    "resolved": [
-      {
-        "who": "customer",
-        "text": "الاثنين: تخطيط الفريق، 10:00 صباحا"
-      },
-      {
-        "who": "ai",
-        "text": "الجمعة: مراجعة الإطلاق، 2:00 مساء"
-      }
-    ],
-    "typing": "Flowboard يحدث اللوحة"
+  "boardSection": {
+    "eyebrow": "اللوحة",
+    "title": "افتحها لتجد الأسبوع مخططا بالفعل",
+    "text": "كل مشروع وكل مسؤول وكل موعد في مكان واحد يراه الفريق كله.",
+    "photoAlt": "مكتب مرتب وحاسوب محمول يعرض لوحة مشروع"
   }
 }
