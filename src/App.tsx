@@ -802,10 +802,10 @@ export default function App() {
             <Reveal>
               <div className="relative overflow-hidden rounded-[26px]">
                 <img src="/photos/cta-team.jpg" alt={t.final.photoAlt} loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0c130f]/90 via-[#0c130f]/70 to-[#0c130f]/35" aria-hidden="true" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0b120e]/95 via-[#0b120e]/78 to-[#0b120e]/55" aria-hidden="true" />
                 <div className="relative px-6 py-16 text-center text-white sm:px-12 sm:py-20">
                   <h2 className="h-section mx-auto max-w-[22ch] text-white">{t.final.title}</h2>
-                  <p className="mx-auto mt-4 max-w-[46ch] text-[16px] leading-relaxed text-white/70">{t.final.text}</p>
+                  <p className="mx-auto mt-4 max-w-[46ch] text-[16px] leading-relaxed text-white/80">{t.final.text}</p>
                   <div className="mx-auto mt-8 max-w-[440px]">
                     <a href="#top" className="btn bg-white text-ink hover:bg-white/90">
                       {t.final.cta}
