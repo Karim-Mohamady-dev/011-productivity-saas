@@ -557,40 +557,39 @@ export default function App() {
               <p className="lead mt-4">{t.benefits.subtitle}</p>
             </Reveal>
 
-            <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-              {(t.benefits.items as unknown as { title: string; text: string }[]).map((item, i) => {
-                if (i === 2) {
+            <div className="mt-10 grid gap-4 md:grid-cols-2">
+              <div className="flex flex-col gap-4">
+                {[0, 1, 3].map((idx) => {
+                  const item = (t.benefits.items as unknown as { title: string; text: string }[])[idx]
+                  const Icon = idx === 0 ? Users : idx === 1 ? CalendarBlank : Kanban
                   return (
-                    <div key={item.title} className="flex flex-col gap-4 lg:row-span-2">
-                      <Reveal className="h-full">
-                        <article className="card flex h-full flex-col overflow-hidden">
-                          <img
-                            src="/photos/product-desk.jpg"
-                            alt={t.boardSection.photoAlt}
-                            loading="lazy"
-                            className="min-h-[240px] w-full flex-1 object-cover"
-                          />
-                          <div className="flex flex-1 flex-col p-6">
-                            <h3 className="h-card">{item.title}</h3>
-                            <p className="body-text mt-2">{item.text}</p>
-                          </div>
-                        </article>
-                      </Reveal>
-                    </div>
+                    <Reveal key={item.title}>
+                      <article className="card h-full p-6 transition-shadow duration-300 hover:shadow-soft">
+                        <span className="grid h-9 w-9 place-items-center rounded-lg bg-accent-soft text-accent" aria-hidden="true">
+                          <Icon size={18} />
+                        </span>
+                        <h3 className="h-card mt-4">{item.title}</h3>
+                        <p className="body-text mt-2">{item.text}</p>
+                      </article>
+                    </Reveal>
                   )
-                }
-                return (
-                  <Reveal key={item.title}>
-                    <article className="card h-full p-6 transition-shadow duration-300 hover:shadow-soft">
-                      <span className="grid h-9 w-9 place-items-center rounded-lg bg-accent-soft text-accent" aria-hidden="true">
-                        {i === 0 ? <Users size={18} /> : i === 1 ? <CalendarBlank size={18} /> : <Kanban size={18} />}
-                      </span>
-                      <h3 className="h-card mt-4">{item.title}</h3>
-                      <p className="body-text mt-2">{item.text}</p>
-                    </article>
-                  </Reveal>
-                )
-              })}
+                })}
+              </div>
+
+              <Reveal className="h-full">
+                <article className="card flex h-full min-h-[380px] flex-col overflow-hidden">
+                  <img
+                    src="/photos/product-desk.jpg"
+                    alt={t.boardSection.photoAlt}
+                    loading="lazy"
+                    className="min-h-[240px] w-full flex-1 basis-0 object-cover"
+                  />
+                  <div className="p-6">
+                    <h3 className="h-card">{(t.benefits.items as unknown as { title: string }[])[2].title}</h3>
+                    <p className="body-text mt-2">{(t.benefits.items as unknown as { text: string }[])[2].text}</p>
+                  </div>
+                </article>
+              </Reveal>
             </div>
           </div>
         </section>
